@@ -18,8 +18,8 @@ find . -name ".gitignore" -delete
 %build
 
 %install
-mkdir -p %{buildroot}%{_datadir}/alsa
-cp -a alsa-ucm-conf/* %{buildroot}%{_datadir}/alsa/ucm2/
+mkdir -p %{buildroot}%{_datadir}/alsa/ucm2
+cp -R alsa-ucm-conf/* %{buildroot}%{_datadir}/alsa/ucm2/
 
 %files
 %{_datadir}/alsa
